@@ -578,6 +578,66 @@
    "correct": 2,
    "kind": "daily",
    "sent": "2026-12-02"
+  },
+  "5805372281706252133": {
+   "word": "goedenavond",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252134": {
+   "word": "hallo",
+   "correct": 1,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252135": {
+   "word": "goedemorgen",
+   "correct": 2,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252136": {
+   "word": "ja",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252137": {
+   "word": "dank je wel",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252138": {
+   "word": "nee",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252139": {
+   "word": "sorry",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252140": {
+   "word": "doei",
+   "correct": 3,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252141": {
+   "word": "alsjeblieft",
+   "correct": 1,
+   "kind": "daily",
+   "sent": "2026-12-03"
+  },
+  "5805372281706252142": {
+   "word": "tot ziens",
+   "correct": 1,
+   "kind": "daily",
+   "sent": "2026-12-03"
   }
  },
  "missed": [],
