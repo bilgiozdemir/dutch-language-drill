@@ -84,7 +84,7 @@
   }
  },
  "today": {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "ids": [
    "hallo",
    "goedemorgen",
@@ -99,126 +99,6 @@
   ]
  },
  "polls": {
-  "5857354399738759606": {
-   "word": "ja",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759607": {
-   "word": "goedemorgen",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759608": {
-   "word": "goedenavond",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759609": {
-   "word": "tot ziens",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759610": {
-   "word": "hallo",
-   "correct": 3,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759611": {
-   "word": "sorry",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759612": {
-   "word": "alsjeblieft",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759613": {
-   "word": "doei",
-   "correct": 0,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759614": {
-   "word": "dank je wel",
-   "correct": 3,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5857354399738759615": {
-   "word": "nee",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192799": {
-   "word": "dank je wel",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192800": {
-   "word": "nee",
-   "correct": 0,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192801": {
-   "word": "hallo",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192802": {
-   "word": "ja",
-   "correct": 0,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192803": {
-   "word": "alsjeblieft",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192804": {
-   "word": "sorry",
-   "correct": 1,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192805": {
-   "word": "goedemorgen",
-   "correct": 0,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192806": {
-   "word": "doei",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192807": {
-   "word": "goedenavond",
-   "correct": 3,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
-  "5861875720401192808": {
-   "word": "tot ziens",
-   "correct": 2,
-   "kind": "daily",
-   "sent": "2026-12-22"
-  },
   "5864127520214878606": {
    "word": "dank je wel",
    "correct": 3,
@@ -638,6 +518,66 @@
    "correct": 0,
    "kind": "daily",
    "sent": "2026-12-29"
+  },
+  "5886642069492991735": {
+   "word": "sorry",
+   "correct": 1,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991736": {
+   "word": "goedenavond",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991737": {
+   "word": "doei",
+   "correct": 3,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991738": {
+   "word": "ja",
+   "correct": 3,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991739": {
+   "word": "alsjeblieft",
+   "correct": 3,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991740": {
+   "word": "nee",
+   "correct": 2,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991741": {
+   "word": "hallo",
+   "correct": 3,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991742": {
+   "word": "goedemorgen",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991743": {
+   "word": "tot ziens",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-31"
+  },
+  "5886642069492991744": {
+   "word": "dank je wel",
+   "correct": 0,
+   "kind": "daily",
+   "sent": "2026-12-31"
   }
  },
  "missed": [],
